@@ -18,10 +18,12 @@ NetApp Consoleの Amazon S3 ストレージの新機能について説明しま�
 
 
 
+[[06-october-2025]]
 == 2025年10月6日
 
 
 
+[[bluexp-is-now-netapp-console]]
 === BlueXPはNetApp Consoleになりました
 
 NetApp Consoleは、強化され再構築されたBlueXP基盤上に構築され、オンプレミスとクラウド環境全体にわたるエンタープライズ グレードのNetAppストレージとNetApp Data Servicesの集中管理を提供し、リアルタイムの分析情報、より高速なワークフロー、および高度なセキュリティとコンプライアンスを備えた簡素化された管理を実現します。
@@ -30,10 +32,12 @@ NetApp Consoleは、強化され再構築されたBlueXP基盤上に構築され
 
 
 
+[[05-march-2023]]
 == 2023年3月5日
 
 
 
+[[ability-to-add-new-buckets-from-bluexp]]
 === BlueXPから新しいバケットを追加する機能
 
 かなり以前から、 BlueXP Canvas で Amazon S3 バケットを表示する機能は提供されてきました。BlueXPから直接新しいバケットを追加したり、既存のバケットのプロパティを変更したりできるようになりました。 https://docs.netapp.com/us-en/storage-management-s3-storage/task-add-s3-bucket.html["新しいAmazon S3バケットを追加する方法を見る"] 。
